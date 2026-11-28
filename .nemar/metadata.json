@@ -1,0 +1,103 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Xiaofei Zhang": {
+      "orcid": "0000-0003-4796-1688"
+    },
+    "Haoyi Zheng": {
+      "orcid": "0000-0003-3720-8684",
+      "affiliations": [
+        {
+          "name": "Vienna University of Technology, Vienna, Austria"
+        }
+      ]
+    },
+    "Jun Li": {
+      "orcid": "0000-0002-0437-5112",
+      "affiliations": [
+        {
+          "name": "School of Vehicle and Mobility, Tsinghua University, Beijing, China"
+        }
+      ]
+    },
+    "Chaosheng Huang": {},
+    "Hong Wang": {
+      "orcid": "0000-0002-5127-2941",
+      "affiliations": [
+        {
+          "name": "School of Vehicle and Mobility, Tsinghua University, Beijing, China"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.27685629",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1109/tits.2025.3641715",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000544",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000544",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Brain-in-the-Loop Learning for Intelligent Vehicle Decision-Making",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "3.83 MB (21 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 participants in a brain-in-the-loop driving simulator study for intelligent vehicle decision-making. The dataset is a BIDS derivative of the figshare release. It contains oxygenated and deoxygenated haemoglobin concentration changes for 8 prefrontal channels, with a 20 s resting-state recording per participant and 5 s driving windows labelled with a human risk label (low or high risk).",
+  "methods_description": "Prefrontal fNIRS was recorded at 50 Hz during simulated driving. Optical data were converted to haemoglobin concentration changes with OxySoft using the modified Lambert-Beer law, with the differential pathlength factor computed from participant age. Driving data are released as 5 s windows; non-overlapping windows were kept and converted to SNIRF/BIDS.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "brain-in-the-loop"
+    },
+    {
+      "term": "driving simulator"
+    },
+    {
+      "term": "intelligent vehicles"
+    },
+    {
+      "term": "decision-making"
+    },
+    {
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    }
+  ],
+  "source_hash": "91521be8a0b55c844985a7affbc3e194cdfdfd5c42b1dc3e7449ec58f5bd4fa0"
+}
