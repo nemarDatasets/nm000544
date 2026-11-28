@@ -9,5 +9,6 @@
   "NIRSPlacementScheme": "n/a",
   "SourceOptodeNote": "The source release gives 8 channels and no source/detector description. Each channel is written as its own nominal pair (S1_D1 ... S8_D8) because SNIRF needs indices; the optode counts are these nominal labels, not a description of the probe.",
   "WavelengthNote": "The source release holds haemoglobin concentrations only and does not state the wavelengths. The SNIRF probe/wavelengths array is required by the format; it holds [0, 0] as a marker for 'not stated'.",
-  "EpochLength": 5.0
+  "EpochLength": 5.0,
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
 }

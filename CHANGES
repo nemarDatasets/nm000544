@@ -1,3 +1,6 @@
+1.0.1 2026-11-28
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
+  - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.0 2026-11-28
   - BIDS copy of the fNIRS arrays of https://doi.org/10.6084/m9.figshare.27685629 (version 2). Changes made to the original:
   - File format: NumPy arrays written as SNIRF, O2Hb/HHb as HbO/HbR, values unchanged.
