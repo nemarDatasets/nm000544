@@ -1,0 +1,38 @@
+{
+  "Name": "Brain-in-the-Loop Learning for Intelligent Vehicle Decision-Making",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Xiaofei Zhang",
+    "Haoyi Zheng",
+    "Jun Li",
+    "Chaosheng Huang",
+    "Hong Wang"
+  ],
+  "EthicsApprovals": [
+    "This study complies with the Declaration of Helsinki and its later amendments. The content and procedures of this study is approved by the Institutional Review Board of Tsinghua University. (https://doi.org/10.1109/tits.2025.3641715)"
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/27685629",
+    "https://doi.org/10.1109/tits.2025.3641715"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/27685629",
+      "DOI": "doi:10.6084/m9.figshare.27685629"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "OxySoft",
+      "Description": "Processing done by the authors before release, in the words of the associated paper (https://doi.org/10.1109/tits.2025.3641715): 'The original optical data is converted to concentration change by OxySoft using modified Lambert-Beer law, where the differential pathlength factor (DPF) is calculated according to the subject's age.' The source release holds only these concentration values; the driving data are released as 5 s windows ('fNIRS data slices for classification model training', source README)."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Format conversion of the released NumPy arrays to SNIRF/BIDS without changing values; each kept 5 s driving window is its own epoched run; windows overlapping the previously kept window were left out (see README and CHANGES)."
+    }
+  ]
+}

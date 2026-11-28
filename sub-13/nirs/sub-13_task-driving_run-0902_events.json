@@ -1,0 +1,23 @@
+{
+  "onset": {
+    "Description": "Start of the window, relative to its first sample",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of the window",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Human risk label the source stores for this window (human_label_total<N>.npy)",
+    "Levels": {
+      "low_risk": "label 0",
+      "high_risk": "label 1"
+    }
+  },
+  "source_episode": {
+    "Description": "0-based index of the driving episode in the source arrays"
+  },
+  "source_window": {
+    "Description": "0-based index of this window inside the source episode array fNIRS_total_O2Hb<N>.npy / fNIRS_total_HHb<N>.npy"
+  }
+}

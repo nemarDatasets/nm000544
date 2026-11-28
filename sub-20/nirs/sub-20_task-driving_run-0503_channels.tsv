@@ -1,0 +1,17 @@
+name	type	source	detector	wavelength_nominal	units	status
+S1_D1 hbo	NIRSCWHBO	S1	D1	n/a	n/a	good
+S1_D1 hbr	NIRSCWHBR	S1	D1	n/a	n/a	good
+S2_D2 hbo	NIRSCWHBO	S2	D2	n/a	n/a	good
+S2_D2 hbr	NIRSCWHBR	S2	D2	n/a	n/a	good
+S3_D3 hbo	NIRSCWHBO	S3	D3	n/a	n/a	good
+S3_D3 hbr	NIRSCWHBR	S3	D3	n/a	n/a	good
+S4_D4 hbo	NIRSCWHBO	S4	D4	n/a	n/a	good
+S4_D4 hbr	NIRSCWHBR	S4	D4	n/a	n/a	good
+S5_D5 hbo	NIRSCWHBO	S5	D5	n/a	n/a	good
+S5_D5 hbr	NIRSCWHBR	S5	D5	n/a	n/a	good
+S6_D6 hbo	NIRSCWHBO	S6	D6	n/a	n/a	good
+S6_D6 hbr	NIRSCWHBR	S6	D6	n/a	n/a	good
+S7_D7 hbo	NIRSCWHBO	S7	D7	n/a	n/a	good
+S7_D7 hbr	NIRSCWHBR	S7	D7	n/a	n/a	good
+S8_D8 hbo	NIRSCWHBO	S8	D8	n/a	n/a	good
+S8_D8 hbr	NIRSCWHBR	S8	D8	n/a	n/a	good

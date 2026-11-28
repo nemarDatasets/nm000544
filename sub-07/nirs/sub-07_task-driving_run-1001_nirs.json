@@ -1,0 +1,13 @@
+{
+  "TaskName": "driving",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 16,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 5.0,
+  "RecordingType": "epoched",
+  "NIRSPlacementScheme": "n/a",
+  "SourceOptodeNote": "The source release gives 8 channels and no source/detector description. Each channel is written as its own nominal pair (S1_D1 ... S8_D8) because SNIRF needs indices; the optode counts are these nominal labels, not a description of the probe.",
+  "WavelengthNote": "The source release holds haemoglobin concentrations only and does not state the wavelengths. The SNIRF probe/wavelengths array is required by the format; it holds [0, 0] as a marker for 'not stated'.",
+  "EpochLength": 5.0
+}

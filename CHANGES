@@ -1,0 +1,7 @@
+1.0.0 2026-11-28
+  - BIDS copy of the fNIRS arrays of https://doi.org/10.6084/m9.figshare.27685629 (version 2). Changes made to the original:
+  - File format: NumPy arrays written as SNIRF, O2Hb/HHb as HbO/HbR, values unchanged.
+  - Resting arrays (8 x 1000): one continuous recording per participant.
+  - Driving arrays (steps x 8 x 250): each kept 5 s window written as its own epoched run; 571 of 105231 windows kept (non-overlapping selection, see README); no concatenation, filtering, scaling or resampling.
+  - Human risk label of each kept window written to events.tsv.
+  - Simulator data, classifier models and scripts not included.
