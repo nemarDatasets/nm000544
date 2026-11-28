@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Brain-in-the-Loop Learning for Intelligent Vehicle Decision-Making",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 participants in a brain-in-the-loop driving simulator study for intelligent vehicle decision-making. The dataset provides oxygenated and deoxygenated haemoglobin concentration changes for 8 prefrontal channels, comprising a 20 s resting-state recording per participant and 5 s driving windows labelled with human risk levels. It is a BIDS derivative of the fNIRS portion of the figshare release, converted to SNIRF.",
+  "methods_description": "Prefrontal fNIRS was recorded at 50 Hz while participants performed simulated driving. Optical data were converted to haemoglobin concentration changes with OxySoft using the modified Lambert-Beer law, with the differential pathlength factor computed from participant age. Driving data are released as 5 s windows labelled low or high risk, and non-overlapping windows were retained for this BIDS copy.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Xiaofei Zhang": {
       "orcid": "0000-0003-4796-1688"
@@ -31,6 +36,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "brain-in-the-loop"
+    },
+    {
+      "term": "driving simulator"
+    },
+    {
+      "term": "intelligent vehicle decision-making"
+    },
+    {
+      "term": "risk perception"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.27685629",
@@ -53,14 +83,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Brain-in-the-Loop Learning for Intelligent Vehicle Decision-Making",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "3.83 MB (21 files)"
   ],
@@ -70,34 +97,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 participants in a brain-in-the-loop driving simulator study for intelligent vehicle decision-making. The dataset is a BIDS derivative of the figshare release. It contains oxygenated and deoxygenated haemoglobin concentration changes for 8 prefrontal channels, with a 20 s resting-state recording per participant and 5 s driving windows labelled with a human risk label (low or high risk).",
-  "methods_description": "Prefrontal fNIRS was recorded at 50 Hz during simulated driving. Optical data were converted to haemoglobin concentration changes with OxySoft using the modified Lambert-Beer law, with the differential pathlength factor computed from participant age. Driving data are released as 5 s windows; non-overlapping windows were kept and converted to SNIRF/BIDS.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "brain-in-the-loop"
-    },
-    {
-      "term": "driving simulator"
-    },
-    {
-      "term": "intelligent vehicles"
-    },
-    {
-      "term": "decision-making"
-    },
-    {
-      "term": "Hemoglobins",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    }
-  ],
-  "source_hash": "91521be8a0b55c844985a7affbc3e194cdfdfd5c42b1dc3e7449ec58f5bd4fa0"
+  "source_hash": "3b31d92706be93d9d828a083f02ced778044a56b9b6b9a4640515504ffcdc493"
 }
