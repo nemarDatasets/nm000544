@@ -34,5 +34,6 @@
       "Name": "nemar-digestion-framework",
       "Description": "Format conversion of the released NumPy arrays to SNIRF/BIDS without changing values; each kept 5 s driving window is its own epoched run; windows overlapping the previously kept window were left out (see README and CHANGES)."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000544"
 }
